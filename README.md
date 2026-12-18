@@ -39,3 +39,5 @@ Small dataset (768 patients). This is a study project, not a tool for real diagn
 
 ## Team
 - Rashid
+- Umud
+- Sakhavat
