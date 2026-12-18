@@ -6,7 +6,7 @@ Machine learning project that predicts whether a patient has diabetes from clini
 Compare interpretable and nonlinear models, handle class imbalance, and choose a decision threshold that misses as few diabetic patients as possible.
 
 ## Dataset
-Pima Indians Diabetes Database (Kaggle): https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
+Pima Indians Diabetes Database ([Hugging Face mirror](https://huggingface.co/datasets/Genius-Society/Pima)):
 768 patients, 8 features, target `Outcome` (1 = diabetes).
 
 ## Data issues found
